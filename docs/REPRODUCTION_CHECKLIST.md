@@ -1,0 +1,13 @@
+# Author-side release checklist
+
+1. Confirm ownership and redistribution permissions for all author contributions and retained upstream files. The upstream MIT licenses are included.
+2. Record exact original backbone repository versions, training parameters, checkpoints, dataset hashes and frozen validation/test score files for each seed. Provide access or exact commands to export the original five forecasters' full scores. The present package cannot recreate those missing score dumps by itself.
+3. Record timestamp mapping, row order, relation mapping, inverse augmentation, seed identifiers, package versions and hardware for each actual run. Ordinal history is required by the final manuscript. Preserve original row order when computing the 10K sample.
+4. Run the diagnostic group-only check on the exact TiRGN dataset. If 4317/3085/2598 does not match, do not force counts. Resolve the manuscript definition/population and regenerate affected results from real scores. Retain selected indices, actual group assignments and rank transition records.
+5. Export and verify Table 11 using the real DiMNet checkpoint and actual score matrices. Candidate identities and all occurrence timestamps must match the exact histories. Record gated residuals and full-vocabulary filtered ranks, not fabricated illustrative values.
+6. Retain actual independently fitted controls and ablations, including no-history, and actual per-seed metrics. The masked no-history release variant is a documented implementation, not recovered run evidence.
+7. Record the actual RHVC coefficient configuration and implementation version, HRI run provenance, dual-branch seeds and computational profiling hardware/settings. Report tie sensitivity for the symbolic baseline and distinguish absolute from incremental memory.
+8. Execute the seven-backbone matrix or native/legacy combination, regenerate metrics and compare against every reported value. Preserve flags and errors rather than editing CSVs. Confirm actual environment; release unit-test environment is not the experiment environment.
+9. Supply actual reproducibility outputs where permitted (e.g., in a separate data artifact or GitHub release) and link them accurately. No measured results are shipped here. Avoid committing private files, credentials, raw large dumps or unauthorized third-party data.
+
+The supplied packages do not establish complete end-to-end numerical reproduction of the final manuscript. The author must reconcile the measured experimental artifacts from the final runs. A source-only release does not itself establish numerical reproducibility.

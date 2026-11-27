@@ -1,0 +1,34 @@
+{
+  "CountTRuCoLa": {
+    "source_zip": "counttrucola",
+    "sha256_of_source_zip": "4e9ccdd90bb2fcb9b06ec34a0e98ea986eca8fef6fc1d351d85259091dfee512"
+  },
+  "DiMNet": {
+    "source_zip": "dimnet",
+    "sha256_of_source_zip": "6c362b7932c70a44062f7c191782e5043b8e833ad219e8e61b5c82e833ad1923"
+  },
+  "HVA": {
+    "source_zip": "HVA_Manuscript_Aligned_Code_Only_v3(2).zip",
+    "sha256_of_source_zip": "244d325efc8782bab7194e4f3025a9c3ce9696c8a5b58af0a7e81efe9da2c030"
+  },
+  "yago_extension": {
+    "dataset": "YAGO",
+    "n_entity": 10623,
+    "n_relation": 10,
+    "train": 161540,
+    "valid": 19523,
+    "test": 20026,
+    "seed": [
+      0
+    ],
+    "data_in_zip": false,
+    "added_scripts": [
+      "scripts/yago_seed0_colab.py",
+      "scripts/recover_dimnet_checkpoint.py"
+    ],
+    "training_runtime_executed": false,
+    "status": "source-level extension; Colab end-to-end unverified",
+    "count_predictor_runtime_only_change": "missing historical head guard; one process, no ray",
+    "dimnet_runtime_change": "missing import os fix, identical model architecture"
+  }
+}

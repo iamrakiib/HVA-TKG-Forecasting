@@ -1,0 +1,56 @@
+{
+  "release_scope": "Source and executable reproducibility utilities; not full numerical replication",
+  "manuscript_sha256": "c87ed88bf2591d1fa2b815034fd0858e654c3fce91c9af015d5a63d47a503f1a",
+  "source_archives": {
+    "HVA_Manuscript_Aligned_Code_Only(3).zip": "d51ae6cc5b548eed479a5d3d47e2cc083c68547d748f38e563e9cc8dcef14680",
+    "HVA_Two_New_Backbones_HVA_Colab(1).zip": "ab8327b89e564a77ea6d447ef78ef44e7df57631d7617f245947a17cdc679353",
+    "HVA_YAGO_DiMNet_CountTRuCoLa_HVA_Seed0(1).zip": "0e90de4f0bec6c67d0e9771577bcf21568591931681d4f9cd09652da9c332384"
+  },
+  "core_hva_model_sha256": {
+    "backbone_integrations/cenet/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "backbone_integrations/counttrucola/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "backbone_integrations/cygnet/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "backbone_integrations/dimnet/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "backbone_integrations/regcn/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "backbone_integrations/temp/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "backbone_integrations/tirgn/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3",
+    "new_backbones/hva_original/hva/hva_model.py": "8a5b2d3eb82289b53918d96b3734dd0cd6cbd9f7045eff371f13add1e8a957d3"
+  },
+  "release_test_environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "device": "CPU"
+  },
+  "tests": {
+    "root_pytest_passed": 14,
+    "native_pytest_passed": 10,
+    "compileall": "passed with upstream invalid escape-sequence warnings",
+    "synthetic_end_to_end": [
+      "legacy HVA training",
+      "paired metric aggregation",
+      "sampled original/inverse checkpoint inference",
+      "case score arithmetic",
+      "native HVA pilot",
+      "explicit mismatch guard"
+    ]
+  },
+  "not_verified": [
+    "actual seven-backbone 105-pair training",
+    "latest raw experiment outputs",
+    "original five upstream score-generation pipelines",
+    "actual reported diagnostic population counts",
+    "actual case-study records",
+    "historical runtime environment"
+  ],
+  "changes": [
+    "seven-backbone frozen-score launcher",
+    "native YAGO-capable package retained",
+    "no-history mask",
+    "diagnostic and case extraction",
+    "paired aggregation and native reportability propagation",
+    "source-only packaging, documentation"
+  ]
+}
